@@ -1,0 +1,29 @@
+[virt-viewer]
+type=spice
+host=192.168.13.14
+port=5905
+password=kER6Jx0/RYCP
+# Password is valid for 120 seconds.
+delete-this-file=1
+fullscreen=0
+title=elmcad_windows11:%d
+toggle-fullscreen=shift+f11
+release-cursor=shift+f12
+secure-attention=ctrl+alt+end
+tls-port=5906
+enable-smartcard=0
+enable-usb-autoshare=1
+usb-filter=-1,-1,-1,-1,0
+tls-ciphers=DEFAULT
+host-subject=O=engine.com,CN=192.168.13.14
+ca=-----BEGIN CERTIFICATE-----\nMIICLDCCAdGgAwIBAgICEAAwCgYIKoZIzj0EAwIwRDELMAkGA1UEBhMCVVMxEzARBgNVBAoMCmVu\nZ2luZS5jb20xIDAeBgNVBAMMF2VsbWNhZC5lbmdpbmUuY29tLjI5NzU5MB4XDTI1MDUxMTA2MTk1\nN1oXDTQ1MTEyMzA2MTk1N1owRDELMAkGA1UEBhMCVVMxEzARBgNVBAoMCmVuZ2luZS5jb20xIDAe\nBgNVBAMMF2VsbWNhZC5lbmdpbmUuY29tLjI5NzU5MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE\nbwkGeOPCDYjw9CvJTcJdfkvsv2IN8uR9AzXs++OFeFqRYotliCibAAoGr877ZAUlX9jI6zVvo/nX\nyOBS3IODHqOBsjCBrzAdBgNVHQ4EFgQUfsKwmwqKFNIOoyA3kYEb0ALDhFgwbQYDVR0jBGYwZIAU\nfsKwmwqKFNIOoyA3kYEb0ALDhFihSKRGMEQxCzAJBgNVBAYTAlVTMRMwEQYDVQQKDAplbmdpbmUu\nY29tMSAwHgYDVQQDDBdlbG1jYWQuZW5naW5lLmNvbS4yOTc1OYICEAAwDwYDVR0TAQH/BAUwAwEB\n/zAOBgNVHQ8BAf8EBAMCAQYwCgYIKoZIzj0EAwIDSQAwRgIhAKF0ASbvejTFGOlEBbHL3cpbGey0\nB9RGVpTqUIYemk03AiEA30kelM+XGY7X9nN0UeLI5VC8X0xbq1STGE0bywV1XUI=\n-----END CERTIFICATE-----\n
+secure-channels=main;inputs;cursor;playback;record;display;smartcard;usbredir
+versions=rhev-win64:2.0-160;rhev-win32:2.0-160;rhel8:7.0-3;rhel7:2.0-6;rhel6:99.0-1
+newer-version-url=http://www.ovirt.org/documentation/admin-guide/virt/console-client-resources
+
+[ovirt]
+host=elmcad.engine.com:443
+vm-guid=1864c25f-682b-40f7-8188-c6b27bd6977e
+sso-token=9vxR2fPGGShaKkHxLCV-cS7-EQLdFW6TWGfkmPqU8CeY5EK5znyM7wQqvJBTDiKWLrOqoNAjhgVjgcX_X9xBjw
+admin=1
+ca=-----BEGIN CERTIFICATE-----\nMIICLDCCAdGgAwIBAgICEAAwCgYIKoZIzj0EAwIwRDELMAkGA1UEBhMCVVMxEzARBgNVBAoMCmVu\nZ2luZS5jb20xIDAeBgNVBAMMF2VsbWNhZC5lbmdpbmUuY29tLjI5NzU5MB4XDTI1MDUxMTA2MTk1\nN1oXDTQ1MTEyMzA2MTk1N1owRDELMAkGA1UEBhMCVVMxEzARBgNVBAoMCmVuZ2luZS5jb20xIDAe\nBgNVBAMMF2VsbWNhZC5lbmdpbmUuY29tLjI5NzU5MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE\nbwkGeOPCDYjw9CvJTcJdfkvsv2IN8uR9AzXs++OFeFqRYotliCibAAoGr877ZAUlX9jI6zVvo/nX\nyOBS3IODHqOBsjCBrzAdBgNVHQ4EFgQUfsKwmwqKFNIOoyA3kYEb0ALDhFgwbQYDVR0jBGYwZIAU\nfsKwmwqKFNIOoyA3kYEb0ALDhFihSKRGMEQxCzAJBgNVBAYTAlVTMRMwEQYDVQQKDAplbmdpbmUu\nY29tMSAwHgYDVQQDDBdlbG1jYWQuZW5naW5lLmNvbS4yOTc1OYICEAAwDwYDVR0TAQH/BAUwAwEB\n/zAOBgNVHQ8BAf8EBAMCAQYwCgYIKoZIzj0EAwIDSQAwRgIhAKF0ASbvejTFGOlEBbHL3cpbGey0\nB9RGVpTqUIYemk03AiEA30kelM+XGY7X9nN0UeLI5VC8X0xbq1STGE0bywV1XUI=\n-----END CERTIFICATE-----\n
